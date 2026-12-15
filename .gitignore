@@ -1,0 +1,8 @@
+.local/
+.entities/
+.screenshots/
+.tmh/
+.settings/
+AGENTS.md
+CLAUDE.md
+~$*.xlsx
